@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:epub="http://www.idpf.org/2007/ops"
+      xml:lang="zh-CN" lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <title>脚注实验页</title>
+  <link rel="stylesheet" type="text/css" href="styles.css"/>
+</head>
+<body>
+  <section epub:type="chapter">
+    <h1>微信读书脚注兼容性实验</h1>
+
+    <p>请在微信读书中分别点击下面三段里的目标词，观察是否出现弹窗、跳转，或完全无反应。</p>
+
+    <h2>方案 A：标准 EPUB noteref + footnote</h2>
+    <p>
+      He was
+      <a href="#fn-hesitant-a" epub:type="noteref" class="note-link">hesitant</a>
+      to answer the question.
+    </p>
+
+    <h2>方案 B：普通锚点跳转脚注</h2>
+    <p id="back-b">
+      She gave a
+      <a href="#note-b-awkward" class="note-link">awkward</a>
+      smile and looked away.
+    </p>
+
+    <h2>方案 C：模拟微信读书私有标记</h2>
+    <p>
+      The child felt
+      <span class="private-note js_readerFooterNote"
+            data-wr-footernote="fragile：脆弱的；易受伤的">fragile</span>
+      after the long journey.
+    </p>
+
+    <section epub:type="footnotes" class="generated-footnotes">
+      <h2>注释区</h2>
+
+      <aside id="fn-hesitant-a" epub:type="footnote">
+        <p><b>hesitant</b>：犹豫的；拿不定主意的。</p>
+      </aside>
+
+      <p id="note-b-awkward">
+        <b>awkward</b>：尴尬的；别扭的；不自然的。
+        <a href="#back-b">返回正文</a>
+      </p>
+    </section>
+  </section>
+</body>
+</html>

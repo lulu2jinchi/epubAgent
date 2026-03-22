@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta name="dtb:uid" content="9781592859894"/>
+</head>
+<docTitle>
+<text>The Gifts of Imperfection</text>
+</docTitle>
+<navMap>
+<navPoint id="navpoint_1" playOrder="1">
+<navLabel>
+<text>Cover</text>
+</navLabel>
+<content src="e9781592859894/xhtml/cover.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_2" playOrder="2">
+<navLabel>
+<text>Title Page</text>
+</navLabel>
+<content src="e9781592859894/xhtml/title.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_3" playOrder="3">
+<navLabel>
+<text>Copyright</text>
+</navLabel>
+<content src="e9781592859894/xhtml/copyright.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_4" playOrder="4">
+<navLabel>
+<text>Dedication</text>
+</navLabel>
+<content src="e9781592859894/xhtml/dedication.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_5" playOrder="5">
+<navLabel>
+<text>10th Anniversary Note from Brené</text>
+</navLabel>
+<content src="e9781592859894/xhtml/fm01.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_6" playOrder="6">
+<navLabel>
+<text>Preface</text>
+</navLabel>
+<content src="e9781592859894/xhtml/preface.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_7" playOrder="7">
+<navLabel>
+<text>Introduction: Wholehearted Living</text>
+</navLabel>
+<content src="e9781592859894/xhtml/intro.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_8" playOrder="8">
+<navLabel>
+<text>Courage, Compassion, and Connection: The Gifts of Imperfection</text>
+</navLabel>
+<content src="e9781592859894/xhtml/fm02.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_9" playOrder="9">
+<navLabel>
+<text>Exploring the Power of Love, Belonging, and Being Enough</text>
+</navLabel>
+<content src="e9781592859894/xhtml/fm03.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_10" playOrder="10">
+<navLabel>
+<text>The Things That Get in the Way</text>
+</navLabel>
+<content src="e9781592859894/xhtml/fm04.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_11" playOrder="11">
+<navLabel>
+<text>Guidepost #1: Cultivating Authenticity: Letting Go of What People Think</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch01.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_12" playOrder="12">
+<navLabel>
+<text>Guidepost #2: Cultivating Self-Compassion: Letting Go of Perfectionism</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch02.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_13" playOrder="13">
+<navLabel>
+<text>Guidepost #3: Cultivating a Resilient Spirit: Letting Go of Numbing and Powerlessness</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch03.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_14" playOrder="14">
+<navLabel>
+<text>Guidepost #4: Cultivating Gratitude and Joy: Letting Go of Scarcity and Fear of the Dark</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch04.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_15" playOrder="15">
+<navLabel>
+<text>Guidepost #5: Cultivating Intuition and Trusting Faith: Letting Go of the Need for Certainty</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch05.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_16" playOrder="16">
+<navLabel>
+<text>Guidepost #6: Cultivating Creativity: Letting Go of Comparison</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch06.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_17" playOrder="17">
+<navLabel>
+<text>Guidepost #7: Cultivating Play and Rest: Letting Go of Exhaustion as a Status Symbol and Productivity as Self-Worth</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch07.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_18" playOrder="18">
+<navLabel>
+<text>Guidepost #8: Cultivating Calm and Stillness: Letting Go of Anxiety as a Lifestyle</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch08.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_19" playOrder="19">
+<navLabel>
+<text>Guidepost #9: Cultivating Meaningful Work: Letting Go of Self-Doubt and “Supposed To”</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch09.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_20" playOrder="20">
+<navLabel>
+<text>Guidepost #10: Cultivating Laughter, Song, and Dance: Letting Go of Being Cool and “Always in Control”</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ch10.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_21" playOrder="21">
+<navLabel>
+<text>Final Thoughts</text>
+</navLabel>
+<content src="e9781592859894/xhtml/bm01.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_22" playOrder="22">
+<navLabel>
+<text>About the Research Process: For Thrill-Seekers and Methodology Junkies</text>
+</navLabel>
+<content src="e9781592859894/xhtml/bm02.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_23" playOrder="23">
+<navLabel>
+<text>Acknowledgments</text>
+</navLabel>
+<content src="e9781592859894/xhtml/ack.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_24" playOrder="24">
+<navLabel>
+<text>Notes</text>
+</navLabel>
+<content src="e9781592859894/xhtml/endnotes.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_25" playOrder="25">
+<navLabel>
+<text>About the Author</text>
+</navLabel>
+<content src="e9781592859894/xhtml/authorbio.xhtml"/>
+</navPoint>
+<navPoint id="navpoint_26" playOrder="26">
+<navLabel>
+<text>Integration Index</text>
+</navLabel>
+<content src="e9781592859894/xhtml/bm03.xhtml"/>
+</navPoint>
+</navMap>
+</ncx>

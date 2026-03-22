@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  line-height: 1.8;
+  color: #222;
+  background: #f7f4ed;
+}
+
+body > section {
+  padding: 8% 10%;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  color: #3b3026;
+  margin: 0 0 1rem;
+}
+
+h1 {
+  font-size: 1.7rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  font-size: 1.15rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+.note-link {
+  color: #8f2d18;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.private-note {
+  color: #005f73;
+  font-weight: 600;
+  text-decoration: underline dotted;
+}
+
+.generated-footnotes {
+  margin-top: 2.5rem;
+  padding: 1.2rem 1rem;
+  border: 1px solid #d7c6af;
+  background: #fbf8f1;
+}
+
+.generated-footnotes p,
+.generated-footnotes aside {
+  margin: 0 0 1rem;
+}
+
+.generated-footnotes a {
+  color: #8f2d18;
+}

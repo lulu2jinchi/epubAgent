@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="bookid" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title>The Gifts of Imperfection - Mini Test EPUB</dc:title>
+    <dc:language>en</dc:language>
+    <dc:identifier id="bookid">urn:uuid:8f2ccdd7-9fd9-4e9d-8d6e-cb0efea4d763</dc:identifier>
+    <dc:creator>Codex</dc:creator>
+    <dc:contributor>Brené Brown (theme inspiration only)</dc:contributor>
+    <dc:description>Original English test content created for EPUB validation. Themes are inspired by authenticity and self-compassion from The Gifts of Imperfection, without reproducing source text.</dc:description>
+    <dc:date>2026-03-14</dc:date>
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="noteImage" href="Images/black-star-superscript.svg" media-type="image/png"/>
+    <item id="footnoteLabStyles" href="text/styles.css" media-type="text/css"/>
+    <item id="chapter1" href="text/chapter-01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2" href="text/chapter-02.xhtml" media-type="application/xhtml+xml"/>
+    <item id="footnoteLab" href="text/footnote-lab.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter1"/>
+    <itemref idref="chapter2"/>
+    <itemref idref="footnoteLab"/>
+  </spine>
+  <guide>
+    <reference type="text" title="Chapter 1" href="text/chapter-01.xhtml"/>
+  </guide>
+</package>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+  <head>
+    <meta name="dtb:uid" content="urn:uuid:8f2ccdd7-9fd9-4e9d-8d6e-cb0efea4d763"/>
+    <meta name="dtb:depth" content="1"/>
+    <meta name="dtb:totalPageCount" content="10"/>
+    <meta name="dtb:maxPageNumber" content="10"/>
+  </head>
+  <docTitle>
+    <text>The Gifts of Imperfection - Mini Test EPUB</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="navPoint-1" playOrder="1">
+      <navLabel>
+        <text>Chapter 1: Authenticity</text>
+      </navLabel>
+      <content src="text/chapter-01.xhtml"/>
+    </navPoint>
+    <navPoint id="navPoint-2" playOrder="2">
+      <navLabel>
+        <text>Chapter 2: Self-Compassion</text>
+      </navLabel>
+      <content src="text/chapter-02.xhtml"/>
+    </navPoint>
+    <navPoint id="navPoint-3" playOrder="3">
+      <navLabel>
+        <text>脚注实验页</text>
+      </navLabel>
+      <content src="text/footnote-lab.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

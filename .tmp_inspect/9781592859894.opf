@@ -1,0 +1,121 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="eisbn" version="3.0" xml:lang="en-us">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title id="t1">The Gifts of Imperfection</dc:title>
+<meta property="title-type" refines="#t1">main</meta>
+<dc:title id="t2">Let Go of Who You Think You're Supposed to Be and Embrace Who You Are</dc:title>
+<meta property="title-type" refines="#t2">subtitle</meta>
+<dc:creator id="creator01">Brené Brown</dc:creator>
+<meta property="role" refines="#creator01" scheme="marc:relators">aut</meta>
+<dc:publisher>Hazelden Publishing</dc:publisher>
+<dc:identifier id="eisbn">9781592859894</dc:identifier>
+<dc:source id="srcisbn">9781616499600</dc:source>
+<meta property="source-of" refines="#srcisbn">pagination</meta>
+<dc:language>EN-US</dc:language>
+<dc:date>2010-09-20</dc:date>
+<meta property="dcterms:modified">2022-01-29T12:00:00Z</meta>
+<meta content="cover-image" name="cover"/>
+<description xmlns="http://purl.org/dc/elements/1.1/">&lt;B&gt;NEW YORK TIMES BESTSELLER&lt;li&gt;This tenth-anniversary edition of the game-changing #1 New York Times bestseller features a new foreword and new tools to make the work your own. &lt;/B&gt;&lt;BR&gt;For over a decade, Bren&amp;eacute; Brown has found a special place in our hearts as a gifted mapmaker and a fellow traveler. She is both a social scientist and a kitchen-table friend whom you can always count on to tell the truth, make you laugh, and, on occasion, cry with you. And what's now become a movement all started with &lt;i&gt;The Gifts of Imperfection&lt;/i&gt;, which has sold more than two million copies in thirty-five different languages across the globe. &lt;BR&gt; What transforms this book from words on a page to effective daily practices are the ten guideposts to wholehearted living. The guideposts not only help us understand the practices that will allow us to change our lives and families, they also walk us through the unattainable and sabotaging expectations that get in the way. &lt;BR&gt; Bren&amp;eacute;...</description>
+</metadata>
+<manifest>
+<item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+<item href="e9781592859894/xhtml/nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+<item href="e9781592859894/styles/9781592859894.css" id="css" media-type="text/css"/>
+<item href="e9781592859894/styles/SS_global.css" id="css1" media-type="text/css"/>
+<item href="e9781592859894/images/9781592859894.jpg" id="cover-image" media-type="image/jpeg" properties="cover-image"/>
+<item href="e9781592859894/xhtml/cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/title.xhtml" id="title" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/adcard.xhtml" id="adcard" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/copyright.xhtml" id="copyright" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/dedication.xhtml" id="dedication" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/toc.xhtml" id="toc" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/fm01.xhtml" id="fm01" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/preface.xhtml" id="preface" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/intro.xhtml" id="intro" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/fm02.xhtml" id="fm02" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/fm03.xhtml" id="fm03" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/fm04.xhtml" id="fm04" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch01.xhtml" id="ch01" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch02.xhtml" id="ch02" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch03.xhtml" id="ch03" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch04.xhtml" id="ch04" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch05.xhtml" id="ch05" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch06.xhtml" id="ch06" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch07.xhtml" id="ch07" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch08.xhtml" id="ch08" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch09.xhtml" id="ch09" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ch10.xhtml" id="ch10" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm01.xhtml" id="bm01" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm02.xhtml" id="bm02" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/ack.xhtml" id="ack" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/endnotes.xhtml" id="endnotes" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/authorbio.xhtml" id="authorbio" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm03.xhtml" id="bm03" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm04.xhtml" id="bm04" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm05.xhtml" id="bm05" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm06.xhtml" id="bm06" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm07.xhtml" id="bm07" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm08.xhtml" id="bm08" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm09.xhtml" id="bm09" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm10.xhtml" id="bm10" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm11.xhtml" id="bm11" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm12.xhtml" id="bm12" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm13.xhtml" id="bm13" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm14.xhtml" id="bm14" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm15.xhtml" id="bm15" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/xhtml/bm16.xhtml" id="bm16" media-type="application/xhtml+xml"/>
+<item href="e9781592859894/images/author.jpg" id="author" media-type="image/jpeg"/>
+<item href="e9781592859894/images/common01.jpg" id="common01" media-type="image/jpeg"/>
+<item href="e9781592859894/images/common02.jpg" id="common02" media-type="image/jpeg"/>
+<item href="e9781592859894/images/common03.jpg" id="common03" media-type="image/jpeg"/>
+<item href="e9781592859894/images/logo.jpg" id="logo" media-type="image/jpeg"/>
+<item href="e9781592859894/images/title.jpg" id="titlea" media-type="image/jpeg"/>
+</manifest>
+<spine toc="ncx">
+<itemref idref="cover"/>
+<itemref idref="adcard"/>
+<itemref idref="title"/>
+<itemref idref="copyright"/>
+<itemref idref="dedication"/>
+<itemref idref="toc"/>
+<itemref idref="fm01"/>
+<itemref idref="preface"/>
+<itemref idref="intro"/>
+<itemref idref="fm02"/>
+<itemref idref="fm03"/>
+<itemref idref="fm04"/>
+<itemref idref="ch01"/>
+<itemref idref="ch02"/>
+<itemref idref="ch03"/>
+<itemref idref="ch04"/>
+<itemref idref="ch05"/>
+<itemref idref="ch06"/>
+<itemref idref="ch07"/>
+<itemref idref="ch08"/>
+<itemref idref="ch09"/>
+<itemref idref="ch10"/>
+<itemref idref="bm01"/>
+<itemref idref="bm02"/>
+<itemref idref="ack"/>
+<itemref idref="endnotes"/>
+<itemref idref="authorbio"/>
+<itemref idref="bm03"/>
+<itemref idref="bm04"/>
+<itemref idref="bm05"/>
+<itemref idref="bm06"/>
+<itemref idref="bm07"/>
+<itemref idref="bm08"/>
+<itemref idref="bm09"/>
+<itemref idref="bm10"/>
+<itemref idref="bm11"/>
+<itemref idref="bm12"/>
+<itemref idref="bm13"/>
+<itemref idref="bm14"/>
+<itemref idref="bm15"/>
+<itemref idref="bm16"/>
+</spine>
+	<guide>
+		<reference href="e9781592859894/xhtml/toc.xhtml" title="Contents" type="toc"/>
+		<reference href="e9781592859894/xhtml/cover.xhtml" title="Cover" type="cover"/>
+		<reference href="e9781592859894/xhtml/cover.xhtml" title="SRL" type="text"/>
+	</guide>
+</package>
