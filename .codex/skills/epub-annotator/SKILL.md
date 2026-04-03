@@ -8,7 +8,7 @@ description: Annotate English EPUB books with Chinese reading aids (vocabulary, 
 Add Chinese reading annotations to English EPUB books using Apple Books popup
 footnotes (`epub:type="noteref"` + `epub:type="footnote"`). Annotations include:
 
-1. **Vocabulary notes** for words beyond the 5000 most common English words
+1. **Vocabulary notes** selected via `lookup_word_ranks.py` using lemma + COCA rank, with a user-configurable frequency cutoff
 2. **Cultural background notes** for Western/cultural references unfamiliar to Chinese readers
 3. **Chapter reading guides (本章导读)** at the start of each chapter
 
@@ -43,6 +43,7 @@ Python standard library (no pip dependencies).
 |--------|---------|
 | `html_to_plaintext.py` | Convert chapter HTML to tagged plaintext |
 | `inject_annotations.py` | Inject annotation JSON into chapter HTML |
+| `lookup_word_ranks.py` | Look up each token's base form in `forms.db` and its COCA rank in `coca-20000.json`; use this to generate vocabulary candidates |
 | `extract_epub.sh` | Extract .epub to a directory |
 | `repackage_epub.sh` | Repackage directory back to .epub |
 
@@ -52,6 +53,13 @@ Python standard library (no pip dependencies).
 |----------|---------|
 | `references/apple-footnote-format.md` | Apple Books popup footnote HTML format |
 | `references/annotation-schema.md` | JSON annotation file schema and examples |
+
+## Bundled Assets
+
+| Asset | Purpose |
+|-------|---------|
+| `assets/forms.db` | Word-form database mapping inflected forms to base forms (lemmas) |
+| `assets/coca-20000.json` | COCA top-20000 word frequency list for judging whether a word is beyond the common 5000-6000 range |
 
 ---
 
@@ -130,11 +138,44 @@ For each chapter, follow these steps:
 
 **Step 2a**: Read the plaintext version of the chapter.
 
-**Step 2b**: Read `book_summary.json` for context (especially for 本章导读).
+**Step 2b**: Determine the user's vocabulary cutoff before generating candidates.
 
-**Step 2c**: Generate the annotation JSON file. See detailed criteria below.
+Rule:
+- If the user explicitly provides a cutoff such as `3000`, `5000`, or `8000`, use it directly
+- If the user does **not** provide a cutoff, ask before continuing
+- Ask a short question such as: `要按超过前多少词来标注生词？例如 3000、5000、8000。`
 
-**Step 2d**: Run injection:
+Meaning of the cutoff:
+- If the cutoff is `5000`, annotate candidate vocabulary from ranks **5001-20000**
+- If the cutoff is `3000`, annotate candidate vocabulary from ranks **3001-20000**
+
+**Step 2c**: Run `lookup_word_ranks.py` on the plaintext to generate vocabulary candidates.
+
+Example command when the user chooses cutoff `5000`:
+```bash
+python3 .codex/skills/epub-annotator/scripts/lookup_word_ranks.py \
+    --unique \
+    --beyond-top 5000 \
+    --max-rank 20000 \
+    --file <chapter.txt>
+```
+
+The script:
+- tokenizes English words from the chapter text
+- looks up each token's base form in `assets/forms.db`
+- looks up the base form's COCA rank in `assets/coca-20000.json`
+- returns only words whose best lemma rank is within the requested range
+
+Use `--beyond-top <cutoff>` when the user provides a single threshold value.
+This means:
+- lower bound = `cutoff + 1`
+- upper bound = `20000` unless the task says otherwise
+
+**Step 2d**: Read `book_summary.json` for context (especially for 本章导读).
+
+**Step 2e**: Generate the annotation JSON file. See detailed criteria below.
+
+**Step 2f**: Run injection:
 ```bash
 python3 .opencode/skills/epub-annotator/scripts/inject_annotations.py \
     <extracted_dir>/chapter.html \
@@ -155,11 +196,23 @@ bash .opencode/skills/epub-annotator/scripts/repackage_epub.sh \
 
 ### Vocabulary Selection Criteria
 
+Use `lookup_word_ranks.py` as the primary filter for vocabulary notes. Judge
+frequency by lemma rank, not surface form.
+
+Default policy:
+- Always run the lookup script first instead of estimating frequency by intuition
+- The vocabulary cutoff is user-configurable; do not silently assume `5000`
+- If the user does not provide a cutoff, ask before proceeding
+- If the user asks for words beyond the most common `N` words, annotate only words whose lemma rank is **N+1 to 20000**
+- Treat the script output as the candidate list, then apply contextual judgment to remove bad or unnecessary annotations
+
 Annotate words that a **Chinese reader with university-level English (CET-6 /
-~5000-6000 word vocabulary)** would likely not know. This includes:
+~5000-6000 word vocabulary)** would likely not know after checking the script
+results. This includes:
 
 **DO annotate:**
-- Words beyond common 5000-6000 English words (e.g., "connotations",
+- Words returned by `lookup_word_ranks.py` for the user-selected cutoff
+  whose meaning is useful to explain in context (e.g., "connotations",
   "precursors", "unambiguously", "paradigm")
 - Academic or technical terms used in everyday context
 - Phrasal verbs with non-obvious meanings (e.g., "cotton on", "toddle off")
@@ -167,11 +220,22 @@ Annotate words that a **Chinese reader with university-level English (CET-6 /
 - Words whose meaning in context differs significantly from the common meaning
 
 **DO NOT annotate:**
-- Common words (within top 5000): "happy", "important", "situation", "building"
+- Common words ranked within the user's cutoff range
+- Words outside the bundled top-20000 list when the user asked for
+  words beyond the most common `N` words; in that mode, keep vocabulary notes
+  within ranks `N+1` to `20000` only
 - Proper nouns that are self-evident (character names, city names readers would know)
 - Words that can be easily understood from context
 - Words already annotated earlier in the same chapter (annotate first occurrence only)
 - More than ~30-50 vocabulary annotations per chapter (avoid over-annotation)
+
+Recommended workflow:
+1. Check whether the user already provided a vocabulary cutoff
+2. If not, ask for the cutoff before doing vocabulary selection
+3. Run `lookup_word_ranks.py --unique --beyond-top <cutoff> --max-rank 20000 --file <chapter.txt>`
+4. Review the candidate list against the chapter context
+5. Keep only the words that genuinely need a Chinese note for this reader
+6. Add cultural notes separately; they do not depend on COCA rank
 
 ### Cultural Background Notes
 
